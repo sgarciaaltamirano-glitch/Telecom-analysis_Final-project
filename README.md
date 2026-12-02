@@ -28,6 +28,6 @@ Análisis de datos de una empresa de Telecomunicaciones en donde se analiza la b
       4.- Luego ve al menú de arriba y haz clic en File, y luego en Open notebook.
       5.- Colab te va a mostrar varias pestañas; fíjate que puedes incluso abrir archivos desde GitHub.
       6.- Pero en este caso, vamos a suponer que tenías tu notebook en Jupyter y ahora lo quieres pasar a un notebook de Google Colab.
-      7.- Haz clic en la que dice Upload. Aquí puedes seleccionar tu archivo desde tu computadora. Por ejemplo, busca el archivo everpeak analysis.
+      7.- Haz clic en la que dice Upload. Aquí puedes seleccionar tu archivo desde tu computadora. Por ejemplo, busca el archivo S7 Versión Estudiante-Proyect-ConecctaTel.ipynb.
       8.- Colab va a abrir tu proyecto.   
 - 
